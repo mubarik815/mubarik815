@@ -6,10 +6,10 @@
 
 
 
-MSC DATA SCIENCE Candidate| health professional
+MSC IN DATA SCIENCE | health professional
 
 
-**I am a data scientist and public health researcher with a strong foundation in Python, R, SQL, and Power BI for data analysis and visualization. I have a deep enthusiasm for machine learning, deep learning, and AI research—especially in the context of healthcare. With a solid background in  health science, I bring a unique ability to understand, interpret, and extract meaningful insights from complex datasets. My passion lies in applying data-driven approaches to solve real-world health challenges.
+**I am a  data science professionals and junior public health researcher with a strong foundation in Python, R, SQL, and Power BI for data analysis and visualization. I have a deep enthusiasm for machine learning, deep learning, and AI research—especially in the context of healthcare. With a solid background in  health science, I bring a unique ability to understand, interpret, and extract meaningful insights from complex datasets. My passion lies in applying data-driven approaches to solve real-world health challenges.
 | SKILL               
 
 - | Python   | 🐍 `🐍
